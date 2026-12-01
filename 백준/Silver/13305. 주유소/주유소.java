@@ -24,9 +24,9 @@ public class Main {
         }
         fuelPrices.remove(fuelPrices.size() - 1);
 
-        int answer = 0;
+        long answer = 0;
         while(true) {
-            int min = Integer.MAX_VALUE;
+            long min = Integer.MAX_VALUE;
             int end = 0;
             for (int i = 0; i < fuelPrices.size(); i++) {
                 if (fuelPrices.get(i) < min) {
@@ -34,7 +34,7 @@ public class Main {
                     end = i;
                 }
             }
-            int roadLengthSum = 0;
+            long roadLengthSum = 0;
             for (int i = end; i < roadLengths.size(); i++) {
                 roadLengthSum += roadLengths.get(i);
             }
